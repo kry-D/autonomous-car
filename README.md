@@ -1,6 +1,6 @@
 # autonomous-car
 פרוייקט בקורס פיתוח תוכנה עבור רכב אוטונומי אינטליגנטי
-דניאל קריידרמן 324533140
+דניאל קריידרמן 
 ## Linux
 
 נדרשת סביבת ROS 2 Humble עם Gazebo Fortress, ‏RViz2 ו־`ros_gz_bridge`, או סביבת Distrobox מוכנה בשם `ros2-humble`.
