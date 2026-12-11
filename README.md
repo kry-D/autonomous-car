@@ -6,6 +6,7 @@
 נדרשת סביבת ROS 2 Humble עם Gazebo Fortress, ‏RViz2 ו־`ros_gz_bridge`, או סביבת Distrobox מוכנה בשם `ros2-humble`.
 
 cd 'מיקום התקייה'
+
   AUTOCAR_RVIZ=1 bash run-demo.sh mission --wait
 
 ## macOS
