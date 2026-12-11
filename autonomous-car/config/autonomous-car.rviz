@@ -1,0 +1,91 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Global Options:
+    Background Color: 20; 28; 40
+    Fixed Frame: project_car/odom
+    Frame Rate: 10
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Полигон
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 36
+      Color: 80; 92; 109
+    - Class: rviz_default_plugins/Path
+      Name: Заданный маршрут
+      Enabled: true
+      Color: 255; 196; 82
+      Line Style: Billboards
+      Line Width: 0.04
+      Topic:
+        Value: /model/project_car/route
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/Path
+      Name: Фактическая траектория
+      Enabled: true
+      Color: 80; 217; 197
+      Line Style: Billboards
+      Line Width: 0.065
+      Topic:
+        Value: /model/project_car/trajectory
+        Durability Policy: Volatile
+        Reliability Policy: Best Effort
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Лидар
+      Enabled: true
+      Selectable: true
+      Color Transformer: FlatColor
+      Color: 255; 120; 110
+      Style: Points
+      Size (Pixels): 3
+      Decay Time: 0
+      Topic:
+        Value: /car/lidar_points
+        Durability Policy: Volatile
+        Reliability Policy: Best Effort
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Машина
+      Enabled: true
+      Topic:
+        Value: /model/project_car/vehicle
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Лучи лидара
+      Enabled: true
+      Topic:
+        Value: /car/lidar_rays
+        Durability Policy: Volatile
+        Reliability Policy: Best Effort
+        History Policy: Keep Last
+        Depth: 1
+    - Class: rviz_default_plugins/Image
+      Name: Передняя камера
+      Enabled: true
+      Topic:
+        Value: /car/stop_view
+        Durability Policy: Volatile
+        Reliability Policy: Best Effort
+        History Policy: Keep Last
+        Depth: 1
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Вид сверху
+      Angle: 0
+      Scale: 62
+      X: 5
+      Y: 0

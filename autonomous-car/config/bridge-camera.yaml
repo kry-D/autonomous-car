@@ -1,0 +1,9 @@
+# Keep bounded transport queues; raw sensor timestamps are preserved.
+- ros_topic_name: "/car/camera"
+  gz_topic_name: "/car/camera"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "ignition.msgs.Image"
+  direction: GZ_TO_ROS
+  subscriber_queue: 1
+  publisher_queue: 1
+  lazy: false
